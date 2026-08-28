@@ -1,3 +1,5 @@
+![PCB Render](assets/render.png)
+
 # The USB C Audio Dongle (TUCAD)
 
 A USB UAC 1.0 dongle and a CH32X035 devboard in one package that also features a USB C upstream??
