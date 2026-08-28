@@ -3,21 +3,21 @@ Description,Quantity,Part #,Unit price,Extended Price USD,Product Link
 2.5V~5.2V 2.7mA 2-Channel 125mWx2@32? Class G TQFN-16-EP(3x3) Audio Amplifiers ,10,HT97220SQER,0.3602,3.60,https://www.lcsc.com/product-detail/C2887178.html
 RISC-V4C 32 Bit 48MHz QFN-20-EP(3x3) Microcontrollers ,10,CH32X035F8U6,0.4259,4.26,https://www.lcsc.com/product-detail/C42442062.html
 Serial SOP-8 Digital to Analog Converters (DAC) ,10,PT8211-S,0.5473,5.47,https://www.lcsc.com/product-detail/C92004.html
-"690mA 22uH ±20% 680mA Magnetic Shielded Inductor SMD,3x3mm Fixed Inductors ",20,ANR3015T220M,0.038,0.76,https://www.lcsc.com/product-detail/C6364792.html
+"690mA 22uH ï¿½20% 680mA Magnetic Shielded Inductor SMD,3x3mm Fixed Inductors ",20,ANR3015T220M,0.038,0.76,https://www.lcsc.com/product-detail/C6364792.html
 USB-C (USB TYPE-C) Receptacle Connector 12 Position Recessed Mount,10,GT-USB-8016B,0.5489,5.49,https://www.lcsc.com/product-detail/C3001295.html
-100nF ±10% 50V Ceramic Capacitor X7R 0603,50,CC0603KRX7R9BB104,0.0151,0.76,https://www.lcsc.com/product-detail/C14663.html
-33pF ±5% 50V Ceramic Capacitor C0G 0603,100,CL10C330JB8NNNC,0.0078,0.78,https://www.lcsc.com/product-detail/C1663.html
-24k? ±1% 100mW 0603 Thick Film Resistor,100,FRC0603F2402TS,0.0027,0.27,https://www.lcsc.com/product-detail/C2930081.html
-75k? ±1% 100mW 0603 Thick Film Resistor,100,FRC0603F7502TS,0.0024,0.24,https://www.lcsc.com/product-detail/C2907067.html
-1uF ±10% 50V Ceramic Capacitor X5R 0603,50,CL10A105KB8NNNC,0.0118,0.59,https://www.lcsc.com/product-detail/C15849.html
-10uF ±20% 25V Ceramic Capacitor X5R 0603,40,CL10A106MA8NRNC,0.0651,2.60,https://www.lcsc.com/product-detail/C96446.html
+100nF ï¿½10% 50V Ceramic Capacitor X7R 0603,50,CC0603KRX7R9BB104,0.0151,0.76,https://www.lcsc.com/product-detail/C14663.html
+33pF ï¿½5% 50V Ceramic Capacitor C0G 0603,100,CL10C330JB8NNNC,0.0078,0.78,https://www.lcsc.com/product-detail/C1663.html
+24k? ï¿½1% 100mW 0603 Thick Film Resistor,100,FRC0603F2402TS,0.0027,0.27,https://www.lcsc.com/product-detail/C2930081.html
+75k? ï¿½1% 100mW 0603 Thick Film Resistor,100,FRC0603F7502TS,0.0024,0.24,https://www.lcsc.com/product-detail/C2907067.html
+1uF ï¿½10% 50V Ceramic Capacitor X5R 0603,50,CL10A105KB8NNNC,0.0118,0.59,https://www.lcsc.com/product-detail/C15849.html
+10uF ï¿½20% 25V Ceramic Capacitor X5R 0603,40,CL10A106MA8NRNC,0.0651,2.60,https://www.lcsc.com/product-detail/C96446.html
 3.5mm Headphone Jack 0.5A 30V Through Hole,10,PJ-320A-4P DIP,0.0526,0.53,https://www.lcsc.com/product-detail/C18185602.html
-2.2k? ±1% 100mW 0603 Thick Film Resistor,100,FRC0603F2201TS,0.0022,0.22,https://www.lcsc.com/product-detail/C2907005.html
+2.2k? ï¿½1% 100mW 0603 Thick Film Resistor,100,FRC0603F2201TS,0.0022,0.22,https://www.lcsc.com/product-detail/C2907005.html
 Diode Independent 60V 1A Surface Mount SOD-123FL,10,DSK16,0.0346,0.35,https://www.lcsc.com/product-detail/C432153.html
 LCSC Shipping,1,LCSC Shipping,9.58,9.58,https://www.lcsc.com/
 ,,,,,
 PCB,1,PCB,2.1,2.10,https://jlcpcb.com/
 Stencil,1,Stencil,3.07,3.07,https://jlcpcb.com/
-JLCPCB Shipping,1,JLCPCB Shipping,8.53,8.53,https://jlcpcb.com/
+JLCPCB Shipping,1,JLCPCB Shipping,8.73,8.73,https://jlcpcb.com/
 ,,,,,
-,,Total:,,51.71,
+,,Total:,,51.91,
