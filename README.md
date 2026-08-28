@@ -1,11 +1,14 @@
-# skibidi-kicad-project
+# The USB C Audio Dongle (TUCAD)
 
-this is a smart README file: a script is provided in scripts/generate_readme.py to help manage this
+A USB UAC 1.0 dongle and a CH32X035 devboard in one package??
 
+[![View PCB on KiCanvas](assets/KiCanvas.png)](https://kicanvas.org/?repo=https://github.com/tobycm/the-usb-c-audio-dongle/tree/main/pcb)
+[![View BOM in iBOM](assets/iBom.png)](https://html-preview.github.io/?url=https://github.com/tobycm/the-usb-c-audio-dongle/blob/main/pcb/bom/ibom.html)
 
+## PCB
 
-## End notes
+![pcb](assets/pcb_preview.png)
 
-Made with <3 by <img src="./assets/logo.png" width="16"> <a href="https://github.com/tobycm">@tobycm</a>
+![3d](assets/3d.png)
 
-This project was funded by [Hack Club](https://hackclub.com), the world's largest nonprofit movement of teenagers making cool projects.
+![schematic](assets/schematic_preview.png)
